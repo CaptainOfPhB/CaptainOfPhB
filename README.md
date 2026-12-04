@@ -1,11 +1,11 @@
 ## 👋 Hi, I am CaptainOfPhB 👨‍💻
 
-- :computer: With over 7 years of full-stack development experience.
-- :robot: Currently focused on **AI agent harness** development.
-- :badminton: Badminton fanatic.
-- :cat: Having two lovely cats.
+- :computer: Full-stack developer building software since 2018.
+- :robot: Currently exploring and building **AI agent harnesses**.
+- :badminton: Badminton enthusiast.
+- :cat: Proud human of two lovely cats.
 
-You can visit my personal site [captainofphb.me](https://captainofphb.me)(will be undergoing a redesign soon) to reach me.
+Feel free to visit my personal website at [captainofphb.me](https://captainofphb.me) to get in touch. A redesign is coming soon!
 
 ## Tech Stack
 
